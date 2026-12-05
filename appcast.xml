@@ -3,6 +3,27 @@
     <channel>
         <title>Corder</title>
         <item>
+            <title>0.15.133</title>
+            <pubDate>Sat, 05 Dec 2026 16:38:37 +0400</pubDate>
+            <sparkle:version>294</sparkle:version>
+            <sparkle:shortVersionString>0.15.133</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Cleaner transcript polish: fewer misspelled words and fewer English terms rewritten into Russian.</li>
+<li>The very first transcript on a new Mac could fail while the on-device model was still being set up. It now waits for the setup to finish.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.133/Corder-0.15.133.zip" length="9489168" type="application/octet-stream" sparkle:edSignature="fCDsI9ezAMptCP7ElP0GlC0k8MnK9o1kuR6ju/i48fASH70TpzQ8Gbkhx8ya349mUNKC7UsfgeD0KyUF453aCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.133/Corder294-293.delta" sparkle:deltaFrom="293" length="622034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4c9QplgxKmwmQkB+s8kPf/tFo+t4lQKWgnzZFam32IMx+pNw723nZvjyGqGN2z9BVuj8TvVf/Ku1ozpr0x1ZAw=="/>
+                <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.133/Corder294-292.delta" sparkle:deltaFrom="292" length="726498" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8MZpuVoHFiRaU/do8O4YU57/taYiERAy87Y8vceg6ENABDxtH2xcQIzh7kt5tK558NZObSg4xjCAFvLgtcoYCQ=="/>
+                <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.133/Corder294-291.delta" sparkle:deltaFrom="291" length="918498" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="z6p/SJLsOJiSHP8Ax4Fngde51+yJxkTvWjXGiAvW5WVifVSSQY4kTa9KRHc9MbDwNg3rnPfL8QmlmSrEFj7wCA=="/>
+                <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.133/Corder294-289.delta" sparkle:deltaFrom="289" length="918122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MYjPWeITxUgP9KksQe148EyziUCrc6NI9zBp3zxkZVonM2IHRIzp/e7/69+iW9JnHu/GBSxg1y4FAOcoyMlUBA=="/>
+                <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.133/Corder294-288.delta" sparkle:deltaFrom="288" length="956610" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iY2UkbJsj+pVxB5RattJejBy3Y0dT5DW1FbI0jfVUD8J6ix5DE7Zcvm4m7g/J+7ZqHW1XdsVDeATJGEAktGGDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.15.132</title>
             <pubDate>Thu, 03 Dec 2026 13:58:10 +0400</pubDate>
             <sparkle:version>293</sparkle:version>
@@ -13,7 +34,7 @@
 <li>Pro: Corder now tells you when 80% of this month&#x27;s cloud hours are used and when they run out, with the date they renew and an option to move to Max.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.132/Corder-0.15.132.zip" length="9487695" type="application/octet-stream" sparkle:edSignature="KvtNwb5pxoGSpnmx/HiVcjDsjV0di+Qi+ragZMXTJGSGA2iYuE375HVSGmzbYHtk72rJIg4yAP/TYw5+9rfsAQ=="/>
+            <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.133/Corder-0.15.132.zip" length="9487695" type="application/octet-stream" sparkle:edSignature="KvtNwb5pxoGSpnmx/HiVcjDsjV0di+Qi+ragZMXTJGSGA2iYuE375HVSGmzbYHtk72rJIg4yAP/TYw5+9rfsAQ=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.132/Corder293-292.delta" sparkle:deltaFrom="292" length="120366" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5gfVMXECy0kqSX0Ncku/46WA4WwVMh3rZ2uOiQrxxqEK/kSPjHk2hrevLbIHjx74yNbWuuRiawPdqrmIshktCQ=="/>
                 <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.132/Corder293-291.delta" sparkle:deltaFrom="291" length="857910" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XdAkWXJ+TATF5YlmRZVi69StqoFnohh8ZBtzXmwfFXyjPrNwiuQgVyrOfMoREpC9RM5CgmVjnwZPj/2Ej6QACA=="/>
@@ -33,33 +54,13 @@
 <li>Security: other programs on your Mac can no longer use Corder&#x27;s local connection to read your library, start a recording or delete files. Only the Corder window can.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.131/Corder-0.15.131.zip" length="9487757" type="application/octet-stream" sparkle:edSignature="pUUuuWA7j6z4UG7Gmn21ZlVjng4k8vGHA1pcQNeSviXRk+r5yONxQsg2a+TdfL79meAvqCpuFyrZNaDVECDTDQ=="/>
+            <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.133/Corder-0.15.131.zip" length="9487757" type="application/octet-stream" sparkle:edSignature="pUUuuWA7j6z4UG7Gmn21ZlVjng4k8vGHA1pcQNeSviXRk+r5yONxQsg2a+TdfL79meAvqCpuFyrZNaDVECDTDQ=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.131/Corder292-291.delta" sparkle:deltaFrom="291" length="844250" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WFcep7A7mOigP0yCT6DTbEUksJhnSzmEW73AzgvfTl34XhMAWOKZe0YuF1OTNz2xDEk2WNgTXeIKU+l2hvWEAg=="/>
                 <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.131/Corder292-289.delta" sparkle:deltaFrom="289" length="860650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wLPA6RnljzCmEL9YLGB5Y6SRRFocPOjaS7CG9LgF/HNMOB+pZa/OuK395kDpVG7Ba/giXSBEBqN4ZgVq+p13Aw=="/>
                 <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.131/Corder292-288.delta" sparkle:deltaFrom="288" length="955062" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tQ2/Rzv/Vyqpn9zBmN44qNCe3sf/A9STcYp1199x/sLI0pwiJgpw+GTo19wfxldqNXmOyiBB7WMf6P4QEg5cCA=="/>
                 <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.131/Corder292-287.delta" sparkle:deltaFrom="287" length="1061022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AIO+XEhaealkDJFGtN5i0U0oal3Yc8i3UF4X+ie5qenuWy53V/etOEbWpSaxxhQ7qaUPxMMlsAA6ZkvJUbrvBQ=="/>
                 <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.131/Corder292-286.delta" sparkle:deltaFrom="286" length="1083994" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KVap+x1dP5K/2iXG+sUig4OihEDhLIs68VBbWUUIDsnAduSwaJTaEE05XjuUQrIpCk7PeibhA9EER7LSo6Y+BA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.15.130</title>
-            <pubDate>Thu, 03 Dec 2026 13:15:22 +0400</pubDate>
-            <sparkle:version>291</sparkle:version>
-            <sparkle:shortVersionString>0.15.130</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Pro and Max plans are back, along with the upgrade options in the app. Everything works as it did in 0.15.128.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.130/Corder-0.15.130.zip" length="9479334" type="application/octet-stream" sparkle:edSignature="pMlI0rkXjCHmsDEM4w3CE2C7+W0PIj6RGoyY3lJodrvlHpFbmUCI3+UmIVaZc9Mu4FX/cHT/bcZupFpnW6BhDA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.130/Corder291-289.delta" sparkle:deltaFrom="289" length="328986" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3yhqPrzI1dBpZPjPo9wl5MLdAqFqbCVVEFhAuXXNSGrHhPg6pTP8Io1vBEjZ+bkFpskzKJD87f59H74mcek6AA=="/>
-                <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.130/Corder291-288.delta" sparkle:deltaFrom="288" length="768530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Aji0qxn3qSHssckJIEBgTt4IAzEqpwRY6rKN4GzAdVEs4iNALRG40TzHcDXZ1MqgXpbtlbQ/oBcK6xl1oQS4BQ=="/>
-                <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.130/Corder291-287.delta" sparkle:deltaFrom="287" length="1008206" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eobPumlmAmYnR7kbxnvotWbWvm6r68Ot6s84nsReW3iryP6PWMlhz/9ORuMy5Ssudx9k4FKh4i6ifXjjOFbkAQ=="/>
-                <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.130/Corder291-286.delta" sparkle:deltaFrom="286" length="1056402" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4ROM6ocojW94U1CUgxX3G5gEYHCLxnB41Y3fAof2ftE+/lEAJlBGYr8AnNJuJ1YWN1L9yM7/X0arGBIMiLBaCg=="/>
-                <enclosure url="https://github.com/halinskiy/corder-updates/releases/download/v0.15.130/Corder291-285.delta" sparkle:deltaFrom="285" length="1050958" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Wb8R9J7NBUPU7k///W7CJDE3Raw1Mc9rQjYA52glKJr12Lh7dWrsDiX2vVhwbTlzHcm8WTsU2zIQc76Re0osCg=="/>
             </sparkle:deltas>
         </item>
     </channel>
